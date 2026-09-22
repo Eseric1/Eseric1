@@ -7,7 +7,7 @@ By day I'm an equipment technician at **TSMC** (north Phoenix). Outside of that 
 **What I work with**
 - Python · FastAPI · TypeScript · React / React Native (Expo)
 - Self-hosted AI tooling — RAG, local LLMs (Ollama), ChromaDB, deterministic extraction & citations
-- SQLite / Postgres · pandas · Chart.js
+- SQLite · pandas · Chart.js
 
 **A few things I've built**
 - [scrapeinsight](https://github.com/Eseric1/scrapeinsight) — point it at a live brand page → deterministic product extraction, pandas stats, and grounded insights (FastAPI + Ollama + Chart.js)
